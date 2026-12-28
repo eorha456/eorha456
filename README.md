@@ -39,40 +39,34 @@
 
 ## 📌 프로젝트 모음
 
-<table>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/eorha456/factoryflow-mes">
-        <img src="./assets/factoryflow.png" alt="FactoryFlow" width="100%" />
-      </a>
-      <br />
-      <br />
-      <a href="https://github.com/eorha456/factoryflow-mes"><b>factoryflow-mes</b></a>
-      <br />
-      <sub>개인 · 골판지 제조 현장용 Mini MES<br />(Spring Boot · JPA · React)</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/eorha456/makerlink">
-        <img src="./assets/makerlink.png" alt="MakerLink" width="100%" />
-      </a>
-      <br />
-      <br />
-      <a href="https://github.com/eorha456/makerlink"><b>makerlink</b></a>
-      <br />
-      <sub>개인 · 제조기업 B2B 자재 매칭 웹<br />(Node.js · Express · MySQL)</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/eorha456/Campus-Remarket">
-        <img src="./assets/campus-remarket.png" alt="Campus ReMarket" width="100%" />
-      </a>
-      <br />
-      <br />
-      <a href="https://github.com/eorha456/Campus-Remarket"><b>Campus-Remarket</b></a>
-      <br />
-      <sub>팀(조장) · 공강 매칭 직거래 플랫폼<br />(Spring Boot · MyBatis · React)</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/eorha456/factoryflow-mes">
+  <img src="./assets/factoryflow.png" alt="FactoryFlow" width="85%" />
+</a>
+<br />
+<a href="https://github.com/eorha456/factoryflow-mes"><b>factoryflow-mes</b></a><br />
+<sub>개인 · 골판지 제조 현장용 Mini MES (Spring Boot · JPA · React)</sub>
+
+<br /><br />
+
+<a href="https://github.com/eorha456/makerlink">
+  <img src="./assets/makerlink.png" alt="MakerLink" width="85%" />
+</a>
+<br />
+<a href="https://github.com/eorha456/makerlink"><b>makerlink</b></a><br />
+<sub>개인 · 제조기업 B2B 자재 매칭 웹 (Node.js · Express · MySQL)</sub>
+
+<br /><br />
+
+<a href="https://github.com/eorha456/Campus-Remarket">
+  <img src="./assets/campus-remarket.png" alt="Campus ReMarket" width="85%" />
+</a>
+<br />
+<a href="https://github.com/eorha456/Campus-Remarket"><b>Campus-Remarket</b></a><br />
+<sub>팀(조장) · 공강 매칭 직거래 플랫폼 (Spring Boot · MyBatis · React)</sub>
+
+</div>
 
 ---
 
