@@ -1,11 +1,93 @@
-# 안녕하세요, 제조 현장의 불편함을 웹으로 푸는 개발자 이광빈입니다.
+<div align="center">
 
-골판지 상자 제조 현장((주)서울지공)에서 3년 3개월간 근무하며 겪은 수기 작업지시·재고 집계의 비효율을 웹 시스템으로 직접 옮겨보며 개발자의 길을 걷고 있습니다.  
-**MES · ERP · 제조 IT 및 백엔드/풀스택** 직무를 목표로, 데이터의 정확성과 현장 사용자가 쓰기 편한 흐름을 함께 챙기는 개발을 지향합니다.
+# 이광빈 | MES · ERP · 제조 IT & Backend Developer
 
-- Email: `eorha456@naver.com`
-- Major: 한국공학대학교 지능형ICT융합공학과 졸업
-- Certifications: 전자캐드기능사 · 전자기기기능사
+**제조 현장에서 3년 3개월간 겪은 불편함을, 직접 웹 시스템으로 옮겨 해결하는 개발자입니다.**
+
+[![Email](https://img.shields.io/badge/Email-eorha456%40naver.com-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:eorha456@naver.com)
+[![GitHub](https://img.shields.io/badge/GitHub-eorha456-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/eorha456)
+
+</div>
+
+---
+
+## Featured Projects
+
+> 무료 서버(Render) 특성상 첫 접속 시 30~50초 정도 대기 시간이 발생할 수 있습니다.
+
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <a href="https://factoryflow-web.onrender.com">
+        <img src="./assets/factoryflow.png" alt="FactoryFlow 대표 화면" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="top">
+      <h3>🏭 FactoryFlow <br/><sub>골판지 상자 제조 현장용 Mini MES · 개인 프로젝트</sub></h3>
+      <p>
+        (주)서울지공 근무 중 겪은 A4 작업지시서와 수기 집계의 비효율을 웹으로 전환한 생산·재고 통합 시스템입니다.
+      </p>
+      <ul>
+        <li><b>BOM 기반 자동 연동</b> — 실적 등록 시 원재료 차감·완제품 입고·완료 전환 일괄 처리</li>
+        <li><b>현장 예외 이중 차단</b> — 일시정지 상태 실적 오입력 차단 및 이상 징후 실시간 배너</li>
+        <li><b>검증 및 배포</b> — 자동화 테스트 64건 통과 · GitHub Actions CI · Render 실배포</li>
+      </ul>
+      <p>
+        <code>Java 25</code> <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>React</code>
+      </p>
+      <a href="https://factoryflow-web.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=render&logoColor=white" /></a>
+      <a href="https://github.com/eorha456/factoryflow-mes"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="46%" align="center">
+      <a href="https://makerlink.onrender.com">
+        <img src="./assets/makerlink.png" alt="MakerLink 대표 화면" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="top">
+      <h3>🔗 MakerLink <br/><sub>제조기업 B2B 자재 매칭 & 성과 분석 웹 · 개인 프로젝트</sub></h3>
+      <p>
+        중소 제조기업의 자재 요청·공급 등록부터 제안·채택, 연락처 공개, 전환 성과 집계까지 연결하는 B2B 매칭 서비스입니다.
+      </p>
+      <ul>
+        <li><b>상태 연동 & 중복 차단</b> — 게시물·제안 상태를 트랜잭션으로 묶고 동시 요청 충돌 방지</li>
+        <li><b>접근 제어 & 성과 집계</b> — 채택 당사자 한정 연락처 공개 및 조회·문의·전환율 대시보드</li>
+        <li><b>즉시 체험 UX</b> — 상단 체험 계정 전환 바로 가입 없이 구매·공급 화면 테스트 가능</li>
+      </ul>
+      <p>
+        <code>Node.js</code> <code>Express</code> <code>MySQL</code> <code>TiDB Cloud</code> <code>React</code>
+      </p>
+      <a href="https://makerlink.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-0F766E?style=flat-square&logo=render&logoColor=white" /></a>
+      <a href="https://github.com/eorha456/makerlink"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="46%" align="center">
+      <a href="https://campus-remarket-t6vk.onrender.com">
+        <img src="./assets/campus-remarket.png" alt="Campus ReMarket 대표 화면" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="top">
+      <h3>🎓 Campus ReMarket <br/><sub>공강 매칭 직거래 & 캠퍼스 생활 플랫폼 · 4인 팀 (조장)</sub></h3>
+      <p>
+        겹치는 공강 시간을 자동 매칭해 안전하게 교내 직거래를 예약하고, 주변가게 AI 리뷰 요약까지 제공하는 통합 플랫폼입니다.
+      </p>
+      <ul>
+        <li><b>조장 역할 & 통합</b> — 팀원 간 어긋난 테이블 구조와 API 응답 형식을 직접 통합</li>
+        <li><b>권한 분리 & CRUD</b> — 학생·사장·관리자 권한 분리 및 사진 업로드·거래 예약 연동</li>
+        <li><b>외부 AI 연동 & 배포</b> — 리뷰 요약 실패 시 기본 안내 폴백 처리 및 Render 실배포</li>
+      </ul>
+      <p>
+        <code>Java</code> <code>Spring Boot</code> <code>MyBatis</code> <code>MySQL</code> <code>React</code>
+      </p>
+      <a href="https://campus-remarket-t6vk.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-4F46E5?style=flat-square&logo=render&logoColor=white" /></a>
+      <a href="https://github.com/eorha456/Campus-Remarket"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -16,9 +98,9 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square)
+![MyBatis](https://img.shields.io/badge/MyBatis-333333?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white)
 
 **Database & Infra**  
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -35,20 +117,9 @@
 
 ---
 
-## Featured Projects
+## Background & Focus
 
-> 무료 서버(Render) 특성상 첫 접속 시 30~50초 정도 대기 시간이 발생할 수 있습니다.
-
-| 프로젝트 | 구분 | 한 줄 소개 | 링크 |
-| :--- | :---: | :--- | :---: |
-| **FactoryFlow** | 개인 | 골판지 상자 제조 현장용 Mini MES (BOM 기반 생산실적 ↔ 재고 자동 연동, 일시정지 이중 검증, 테스트 64건) | [Repo](https://github.com/eorha456/factoryflow-mes) · [Live](https://factoryflow-web.onrender.com) |
-| **MakerLink** | 개인 | 제조기업 B2B 자재 매칭 & 홍보 전환 성과 분석 웹 (제안·채택 상태 연동, 연락처 접근 제어, 체험 모드 지원) | [Repo](https://github.com/eorha456/makerlink) · [Live](https://makerlink.onrender.com) |
-| **Campus ReMarket** | 팀(조장) | 공강 시간표 매칭 직거래 & 캠퍼스 생활 통합 플랫폼 (테이블·응답 통합, 외부 AI 리뷰 요약, 실배포) | [Repo](https://github.com/eorha456/Campus-Remarket) · [Live](https://campus-remarket-t6vk.onrender.com) |
-
----
-
-## Focus
-
-- **제조 현장 이해 → 소프트웨어 구현:** 작업지시 확인, 수량 집계, 불량 선별 등 현장 흐름을 DB 설계와 화면 UX로 연결합니다.
-- **데이터 정확성 & 예외 방어:** 일괄 처리(트랜잭션), 동시 수정 충돌 방지, 권한 분리, 자동화 테스트로 운영 중 오류를 줄입니다.
-- **끝까지 확인하는 습관:** 로컬 구현에 그치지 않고 클라우드 실배포와 실제 화면 동작 검증까지 직접 마무리합니다.
+- **Career:** (주)서울지공 골판지 상자 제조 현장 3년 3개월 (산업기능요원 복무 포함)
+- **Education:** 한국공학대학교 지능형ICT융합공학과 졸업
+- **Certifications:** 전자캐드기능사 · 전자기기기능사
+- **Focus:** 현장 사용자의 불편을 데이터와 화면으로 풀어내는 일, 오류 시 데이터 정합성을 지키는 일, 로컬 구현에서 끝내지 않고 실배포까지 검증하는 일
